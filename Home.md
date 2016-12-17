@@ -4,4 +4,4 @@ In the wiki pages you will find the more detailed documentation of the LibreSola
 
 # Content
 
-* Hardware Description
+* [Hardware Description](https://github.com/LibreSolar/BMS48V/wiki/Hardware-Description)
